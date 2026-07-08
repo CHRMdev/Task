@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Agenda de Contatos</h1>
+    <form id="formContato">
+        <label for="inputNome">Nome:</label>
+        <input type="text" placeholder="Digite o nome" id="inputNome" name="nome" required>
+        <br><br>
+        <label for="inputTelefone">Telefone:</label>
+        <input type="tel" placeholder="Digite o telefone" id="inputTelefone" name="telefone" required>
+        <br><br>
+        <button type="submit">Adicionar Contato</button>
+    </form>
+    <table id="tabelaContatos">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Telefone</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Os contatos serão adicionados aqui -->
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
